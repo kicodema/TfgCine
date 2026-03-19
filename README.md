@@ -1,2 +1,2 @@
 # TfgCine
-Trabajo e cine fin de grado
+Trabajo de cine fin de grado
